@@ -12,10 +12,6 @@ A simple and easy-to-use calculator web application designed to make everyday ca
 
 ## 📸 Screenshot
 
-Add a screenshot of your calculator to the repository as `screenshot.png`.
-
-Then display it here:
-
 ![Calculator Preview](assets/Screenshot_3.png)
 
 ## 🛠️ Technologies Used
