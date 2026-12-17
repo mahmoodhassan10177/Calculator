@@ -54,7 +54,8 @@ Calculator/
 ├── index.html
 ├── style.css
 ├── script.js
-├── screenshot.png
+├── assets/
+│   └── Screenshot_3.png
 └── README.md
 ```
 
